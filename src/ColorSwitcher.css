@@ -1,0 +1,17 @@
+.color-container {
+  text-align: center;
+  margin: 20px;
+}
+
+.red {
+  color: red;
+}
+
+.blue {
+  color: blue;
+}
+
+button {
+  padding: 8px 12px;
+  cursor: pointer;
+}

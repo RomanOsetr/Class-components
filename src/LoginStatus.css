@@ -1,0 +1,9 @@
+.login-status {
+  text-align: center;
+  margin: 20px;
+}
+
+button {
+  padding: 8px 12px;
+  cursor: pointer;
+}

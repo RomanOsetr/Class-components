@@ -1,0 +1,9 @@
+.click-button {
+  text-align: center;
+  margin: 20px;
+}
+
+button {
+  padding: 10px 15px;
+  cursor: pointer;
+}
